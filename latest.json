@@ -1,10 +1,10 @@
 {
- "code": 128,
- "name": "1.1.13",
- "notes": "Pamje e re e njëtrajtshme: shkronja më të mëdha për televizorin; butonat, etiketat dhe fokusi njësoj kudo; emri i filmit nën posterin ku je; “Vazhdo” me kohën që mbetet; më pak ngecje pas hapjes",
- "file": "kinoteka2-128.ktu",
- "sha256": "5247d33a8caf445fc435f64394e2d8fcb9ea2d34e4faf9e55cda7d7d03e46b0c",
- "size": 13655469,
+ "code": 130,
+ "name": "1.1.14",
+ "notes": "Menyja me ikona (hapet me shigjetën majtas), Mbrapa të kthen te i njëjti film kudo, përshkrimet te Të rejat dhe data te Së shpejti, asgjë nuk lëviz ndërsa ngarkohet.",
+ "file": "kinoteka2-130.ktu",
+ "sha256": "87b59389099c04175d0825ca23fcebb1dc9f61e9161f7fef99f56826e406e035",
+ "size": 13660881,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
