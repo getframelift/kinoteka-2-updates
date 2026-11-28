@@ -1,10 +1,10 @@
 {
- "code": 126,
- "name": "1.1.12",
- "notes": "Hyrja më e butë (Kreu gati pas saj, çdo buton e kalon); pa kutinë e ndritshme mbi postera; njoftimet lart djathtas; butonat lart s’priten më; përshkrime me fjali të plota; Cilësimet pa tekst të prerë; fokusi gjithmonë i plotë",
- "file": "kinoteka2-126.ktu",
- "sha256": "9b462e81b0ffe9163cf7b8f2ed33e4ad9d43c82cca724620098f60228b9541f7",
- "size": 13652441,
+ "code": 128,
+ "name": "1.1.13",
+ "notes": "Pamje e re e njëtrajtshme: shkronja më të mëdha për televizorin; butonat, etiketat dhe fokusi njësoj kudo; emri i filmit nën posterin ku je; “Vazhdo” me kohën që mbetet; më pak ngecje pas hapjes",
+ "file": "kinoteka2-128.ktu",
+ "sha256": "5247d33a8caf445fc435f64394e2d8fcb9ea2d34e4faf9e55cda7d7d03e46b0c",
+ "size": 13655469,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
