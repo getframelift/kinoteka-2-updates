@@ -1,10 +1,10 @@
 {
- "code": 134,
- "name": "1.1.16",
- "notes": "Kur titrat shqip mungojnë, filmi hapet nga filma24 (serveri 3, me titrat e veta).",
- "file": "kinoteka2-134.ktu",
- "sha256": "de241750e8b5ff2c9cedcf9cd4a6e3a8f1488c1d4539bd7b5a98f275cfc92687",
- "size": 13668429,
+ "code": 135,
+ "name": "1.1.17",
+ "notes": "Kur titrat e filmit vijnë vonë ose nuk përputhen, shtohen titrat shqip të filma24.",
+ "file": "kinoteka2-135.ktu",
+ "sha256": "18ed40cb6b8686160d040cfc9ec3e96e54fb913908ba6fd0ea3e7791cc185f24",
+ "size": 13668765,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
