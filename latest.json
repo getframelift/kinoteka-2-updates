@@ -1,10 +1,10 @@
 {
- "code": 135,
- "name": "1.1.17",
- "notes": "Kur titrat e filmit vijnë vonë ose nuk përputhen, shtohen titrat shqip të filma24.",
- "file": "kinoteka2-135.ktu",
- "sha256": "18ed40cb6b8686160d040cfc9ec3e96e54fb913908ba6fd0ea3e7791cc185f24",
- "size": 13668765,
+ "code": 137,
+ "name": "1.1.18",
+ "notes": "Titrat shqip nga faqet me skedarë të dëmtuar tani ndreqen dhe shfaqen.",
+ "file": "kinoteka2-137.ktu",
+ "sha256": "8ab38177ed0b85dee61c1350593fe62501b44aeb9075cf0d9942538711dccebd",
+ "size": 13670113,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
