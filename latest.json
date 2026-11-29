@@ -1,10 +1,10 @@
 {
- "code": 130,
- "name": "1.1.14",
- "notes": "Menyja me ikona (hapet me shigjetën majtas), Mbrapa të kthen te i njëjti film kudo, përshkrimet te Të rejat dhe data te Së shpejti, asgjë nuk lëviz ndërsa ngarkohet.",
- "file": "kinoteka2-130.ktu",
- "sha256": "87b59389099c04175d0825ca23fcebb1dc9f61e9161f7fef99f56826e406e035",
- "size": 13660881,
+ "code": 132,
+ "name": "1.1.15",
+ "notes": "Episodet e serialeve ngarkohen përsëri, titrat shqip provohen më mirë (dhe nga filma24 kur mungojnë), Top 10 me 10 filma, menyja nuk e bllokon më aplikacionin.",
+ "file": "kinoteka2-132.ktu",
+ "sha256": "f335e724866a3813727480deebc0103b26e05aed84513d0c115027d58d0f99b7",
+ "size": 13667433,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
