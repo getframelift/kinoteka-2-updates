@@ -1,10 +1,10 @@
 {
- "code": 151,
- "name": "1.1.21",
- "notes": "Përshkrimet mbarojnë te një presje, jo në mes të fjalës (te filmi: “Lexo më shumë”); “Vazhdo” njësoj kudo; trailerët pa ekranet e YouTube; filmat pa foto tregojnë emrin; një ekran i vetëm kur nis filmi; ora dhe teksti lexohen edhe mbi foto të ndritshme; “Ky TV” dhe “Burimet” në pak rreshta.",
- "file": "kinoteka2-151.ktu",
- "sha256": "40147ac1c12bd39feb4ef55f1630d3b571c820051b704e9120b2da37324d068d",
- "size": 13757462,
+ "code": 153,
+ "name": "1.1.22",
+ "notes": "Edhe 12 183 përshkrime filmash në shqip nga Gemini (në vend të përkthimeve të Google-it).",
+ "file": "kinoteka2-153.ktu",
+ "sha256": "3fd5ec52240ce7003ce71edfa4b441ef2b19c49716ccfd78c74885eaabf4fb92",
+ "size": 13853166,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
