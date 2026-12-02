@@ -1,10 +1,10 @@
 {
- "code": 140,
- "name": "1.1.19",
- "notes": "Kreu më i qetë: hero ndryshon njëherësh, rreshtat rrëshqasin pa kërcime, faqja e filmit hapet menjëherë, profili dhe shijet para Kreut.",
- "file": "kinoteka2-140.ktu",
- "sha256": "4eb0aebd1b516c39dbb59fc66a51b213ed93126d62c198ae5c919da1f3e04fe3",
- "size": 13675409,
+ "code": 150,
+ "name": "1.1.20",
+ "notes": "Përshkrimet e filmave, serialeve dhe episodeve tani në shqip me AI (jo Google). Titrat e dëmtuara ndreqen. Fotot ngarkohen pa e ngadalësuar aplikacionin.",
+ "file": "kinoteka2-150.ktu",
+ "sha256": "ce3cf61e54aa3181f87f6a6133eba73cec7fb2eb08e2df7266e1a90955fd4a54",
+ "size": 13593201,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
