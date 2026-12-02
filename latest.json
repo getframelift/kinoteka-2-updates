@@ -1,10 +1,10 @@
 {
- "code": 150,
- "name": "1.1.20",
- "notes": "Përshkrimet e filmave, serialeve dhe episodeve tani në shqip me AI (jo Google). Titrat e dëmtuara ndreqen. Fotot ngarkohen pa e ngadalësuar aplikacionin.",
- "file": "kinoteka2-150.ktu",
- "sha256": "ce3cf61e54aa3181f87f6a6133eba73cec7fb2eb08e2df7266e1a90955fd4a54",
- "size": 13593201,
+ "code": 151,
+ "name": "1.1.21",
+ "notes": "Përshkrimet mbarojnë te një presje, jo në mes të fjalës (te filmi: “Lexo më shumë”); “Vazhdo” njësoj kudo; trailerët pa ekranet e YouTube; filmat pa foto tregojnë emrin; një ekran i vetëm kur nis filmi; ora dhe teksti lexohen edhe mbi foto të ndritshme; “Ky TV” dhe “Burimet” në pak rreshta.",
+ "file": "kinoteka2-151.ktu",
+ "sha256": "40147ac1c12bd39feb4ef55f1630d3b571c820051b704e9120b2da37324d068d",
+ "size": 13757462,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
