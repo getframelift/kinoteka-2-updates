@@ -1,10 +1,10 @@
 {
- "code": 153,
- "name": "1.1.22",
- "notes": "Edhe 12 183 përshkrime filmash në shqip nga Gemini (në vend të përkthimeve të Google-it).",
- "file": "kinoteka2-153.ktu",
- "sha256": "3fd5ec52240ce7003ce71edfa4b441ef2b19c49716ccfd78c74885eaabf4fb92",
- "size": 13853166,
+ "code": 155,
+ "name": "1.1.23",
+ "notes": "Titrat shqip të filma24 të parat për çdo film, gjithmonë mbi kopjen e mirë; pa shënimet si [ushtari bërtet]; filmat e filma24 që s’i kishim; filmat shqip gjenden te filma24 edhe me emrin shqip.",
+ "file": "kinoteka2-155.ktu",
+ "sha256": "02b4047952c13fa054a86455de4d0b22ecb2bf96245fdea21bc7bc5bdc5b9872",
+ "size": 13855762,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
