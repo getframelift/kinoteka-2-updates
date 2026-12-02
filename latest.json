@@ -1,10 +1,10 @@
 {
- "code": 137,
- "name": "1.1.18",
- "notes": "Titrat shqip nga faqet me skedarë të dëmtuar tani ndreqen dhe shfaqen.",
- "file": "kinoteka2-137.ktu",
- "sha256": "8ab38177ed0b85dee61c1350593fe62501b44aeb9075cf0d9942538711dccebd",
- "size": 13670113,
+ "code": 140,
+ "name": "1.1.19",
+ "notes": "Kreu më i qetë: hero ndryshon njëherësh, rreshtat rrëshqasin pa kërcime, faqja e filmit hapet menjëherë, profili dhe shijet para Kreut.",
+ "file": "kinoteka2-140.ktu",
+ "sha256": "4eb0aebd1b516c39dbb59fc66a51b213ed93126d62c198ae5c919da1f3e04fe3",
+ "size": 13675409,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
