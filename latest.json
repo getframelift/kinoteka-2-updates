@@ -1,10 +1,10 @@
 {
- "code": 157,
- "name": "1.1.24",
- "notes": "Titrat e filma24 dalin të parat kur janë po aq në kohë sa më të mirat; nga kopjet po aq të mira, zgjidhet ajo me të cilën titrat e filma24 janë në kohë.",
- "file": "kinoteka2-157.ktu",
- "sha256": "a0031ce7d558b5f233c78de938bb69274dbd81b49a1c615b4dce05f8e42b2dcc",
- "size": 13856346,
+ "code": 159,
+ "name": "1.1.25",
+ "notes": "Kur një film nuk ka kopje gati, Kinoteka e kërkon te filma24 dhe e luan prej andej (p.sh. The Albanian, The Marriage).",
+ "file": "kinoteka2-159.ktu",
+ "sha256": "4a793d5e0977919bc2fa01abc31d0cdd0c9bd54f8b27399d6fc5d794f51e07d7",
+ "size": 13856850,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
