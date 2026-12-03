@@ -1,10 +1,10 @@
 {
- "code": 155,
- "name": "1.1.23",
- "notes": "Titrat shqip të filma24 të parat për çdo film, gjithmonë mbi kopjen e mirë; pa shënimet si [ushtari bërtet]; filmat e filma24 që s’i kishim; filmat shqip gjenden te filma24 edhe me emrin shqip.",
- "file": "kinoteka2-155.ktu",
- "sha256": "02b4047952c13fa054a86455de4d0b22ecb2bf96245fdea21bc7bc5bdc5b9872",
- "size": 13855762,
+ "code": 157,
+ "name": "1.1.24",
+ "notes": "Titrat e filma24 dalin të parat kur janë po aq në kohë sa më të mirat; nga kopjet po aq të mira, zgjidhet ajo me të cilën titrat e filma24 janë në kohë.",
+ "file": "kinoteka2-157.ktu",
+ "sha256": "a0031ce7d558b5f233c78de938bb69274dbd81b49a1c615b4dce05f8e42b2dcc",
+ "size": 13856346,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
