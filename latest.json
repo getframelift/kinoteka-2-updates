@@ -1,10 +1,10 @@
 {
- "code": 164,
- "name": "1.1.27",
- "notes": "Edhe 845 përshkrime filmash në shqip nga Gemini.",
- "file": "kinoteka2-164.ktu",
- "sha256": "1cc0d1170547e00d35c4fbcf0f9eb999204633644e3eeba1ce8dd23bb14d3dfa",
- "size": 13870746,
+ "code": 166,
+ "name": "1.1.28",
+ "notes": "Kontrolli i plotë: Kinoteka kontrollon vetë titrat shqip të filma24 dhe 200 filmat më të shikuar, si të ishte shtypur “Shiko” (Cilësimet → Kontrolli i plotë).",
+ "file": "kinoteka2-166.ktu",
+ "sha256": "e78facd30dc0059f28222d125aeef8e7a21f23ffeb2b2af9d9f61be6e6c3f25f",
+ "size": 13873178,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
