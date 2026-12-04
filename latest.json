@@ -1,10 +1,10 @@
 {
- "code": 159,
- "name": "1.1.25",
- "notes": "Kur një film nuk ka kopje gati, Kinoteka e kërkon te filma24 dhe e luan prej andej (p.sh. The Albanian, The Marriage).",
- "file": "kinoteka2-159.ktu",
- "sha256": "4a793d5e0977919bc2fa01abc31d0cdd0c9bd54f8b27399d6fc5d794f51e07d7",
- "size": 13856850,
+ "code": 163,
+ "name": "1.1.26",
+ "notes": "Raporti tregon deri kur është paguar Real-Debrid, që të dihet kur duhet rinovuar.",
+ "file": "kinoteka2-163.ktu",
+ "sha256": "9cce4eb3f18edbfb72f3da5674d69fecdc5b62254d30d0f0571a168d9fc7cf05",
+ "size": 13870022,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
