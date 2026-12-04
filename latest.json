@@ -1,10 +1,10 @@
 {
- "code": 166,
- "name": "1.1.28",
- "notes": "Kontrolli i plotë: Kinoteka kontrollon vetë titrat shqip të filma24 dhe 200 filmat më të shikuar, si të ishte shtypur “Shiko” (Cilësimet → Kontrolli i plotë).",
- "file": "kinoteka2-166.ktu",
- "sha256": "e78facd30dc0059f28222d125aeef8e7a21f23ffeb2b2af9d9f61be6e6c3f25f",
- "size": 13873178,
+ "code": 168,
+ "name": "1.1.29",
+ "notes": "Kontrolli i plotë kontrollon çdo film; një film pa titra shqip në kohë fshihet derisa të rregullohet.",
+ "file": "kinoteka2-168.ktu",
+ "sha256": "b9ca1727551ac6ad5ea1f6dfddd05083ce4beeffb84efed2a8c09774875b7177",
+ "size": 13873862,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
