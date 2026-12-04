@@ -1,10 +1,10 @@
 {
- "code": 163,
- "name": "1.1.26",
- "notes": "Raporti tregon deri kur është paguar Real-Debrid, që të dihet kur duhet rinovuar.",
- "file": "kinoteka2-163.ktu",
- "sha256": "9cce4eb3f18edbfb72f3da5674d69fecdc5b62254d30d0f0571a168d9fc7cf05",
- "size": 13870022,
+ "code": 164,
+ "name": "1.1.27",
+ "notes": "Edhe 845 përshkrime filmash në shqip nga Gemini.",
+ "file": "kinoteka2-164.ktu",
+ "sha256": "1cc0d1170547e00d35c4fbcf0f9eb999204633644e3eeba1ce8dd23bb14d3dfa",
+ "size": 13870746,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
