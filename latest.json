@@ -1,10 +1,10 @@
 {
- "code": 170,
- "name": "1.1.30",
- "notes": "Hyrja luan më butë: aplikacioni ngarkohet pa e ndalur.",
- "file": "kinoteka2-170.ktu",
- "sha256": "f51906d7762d4dc2152778c20e36296f472835a19da3394c8f7a8fc80d1d3f1e",
- "size": 13877562,
+ "code": 171,
+ "name": "1.1.31",
+ "notes": "Pamje e re si Netflix: menyja lart, filmi i zgjedhur në krye, posterat zmadhohen me përshkrimin poshtë, butona të rinj. Kategoritë dhe Kërko janë gjithmonë në menu.",
+ "file": "kinoteka2-171.ktu",
+ "sha256": "0b05f4f6881b1fc2378c1af768eea044ae66a918dc34f0119334abf775fa76d8",
+ "size": 13887313,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
