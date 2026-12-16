@@ -1,10 +1,10 @@
 {
- "code": 174,
- "name": "1.1.32",
- "notes": "Rregullim për telefonin: butonat e filmit në krye punojnë me prekje dhe rrëshqitja lëviz faqen. Shkronja më të mëdha në telefon. Emrat e gjatë duken të plotë.",
- "file": "kinoteka2-174.ktu",
- "sha256": "b733e64b2beaad908bc9eaca54de32e9c78d85347f5651e7804bf7cd5f0ee04a",
- "size": 13887759,
+ "code": 176,
+ "name": "1.1.33",
+ "notes": "Kreu si Netflix: radhë me foto të vogla e të gjera me emrin e filmit, disa radhë në ekran, dhe më pak tekst.",
+ "file": "kinoteka2-176.ktu",
+ "sha256": "5630ff586e79fb61d0c6ea8977899e16cc81b5ac46a8b8f5ec84a06686b8f5d0",
+ "size": 13888234,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
