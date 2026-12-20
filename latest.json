@@ -1,10 +1,10 @@
 {
- "code": 176,
- "name": "1.1.33",
- "notes": "Kreu si Netflix: radhë me foto të vogla e të gjera me emrin e filmit, disa radhë në ekran, dhe më pak tekst.",
- "file": "kinoteka2-176.ktu",
- "sha256": "5630ff586e79fb61d0c6ea8977899e16cc81b5ac46a8b8f5ec84a06686b8f5d0",
- "size": 13888234,
+ "code": 178,
+ "name": "1.1.34",
+ "notes": "Pamje krejt e re e Kinotekës: sfond i errët, tituj elegantë, ngjyrë ari, postera më të mëdhenj dhe më pak tekst në çdo faqe.",
+ "file": "kinoteka2-178.ktu",
+ "sha256": "5663d4adcc897388d5492b004b613ca01a6bf0658f33bfcfd9b916a35c7401fd",
+ "size": 13960536,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
