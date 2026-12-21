@@ -1,10 +1,10 @@
 {
- "code": 178,
- "name": "1.1.34",
- "notes": "Pamje krejt e re e Kinotekës: sfond i errët, tituj elegantë, ngjyrë ari, postera më të mëdhenj dhe më pak tekst në çdo faqe.",
- "file": "kinoteka2-178.ktu",
- "sha256": "5663d4adcc897388d5492b004b613ca01a6bf0658f33bfcfd9b916a35c7401fd",
- "size": 13960536,
+ "code": 180,
+ "name": "1.1.35",
+ "notes": "Rregullime nga videoja jote: radhët nuk rrëshqasin më bosh, faqja e filmit më e pastër, titujt dhe skedat nuk mbulohen më. Titrat e filma24 vijnë menjëherë.",
+ "file": "kinoteka2-180.ktu",
+ "sha256": "3cdc29ed16dcc1899c77874f79e63b8247e0ebcce6fd224200828832835137ac",
+ "size": 13963507,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
