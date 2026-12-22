@@ -1,10 +1,10 @@
 {
- "code": 180,
- "name": "1.1.35",
- "notes": "Rregullime nga videoja jote: radhët nuk rrëshqasin më bosh, faqja e filmit më e pastër, titujt dhe skedat nuk mbulohen më. Titrat e filma24 vijnë menjëherë.",
- "file": "kinoteka2-180.ktu",
- "sha256": "3cdc29ed16dcc1899c77874f79e63b8247e0ebcce6fd224200828832835137ac",
- "size": 13963507,
+ "code": 181,
+ "name": "1.1.36",
+ "notes": "Kreu i ri: filmi ku ndalesh del i madh sipër, me trailerin e tij. Shkronja të qarta kudo, përshkrimi i plotë te faqja e filmit, dhe shumë rregullime.",
+ "file": "kinoteka2-181.ktu",
+ "sha256": "f8e27cd274b6d817fc98090e33564d9d0bcbb60544e84838d9f122c3609d5b43",
+ "size": 14002940,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
