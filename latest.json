@@ -1,10 +1,10 @@
 {
- "code": 181,
- "name": "1.1.36",
- "notes": "Kreu i ri: filmi ku ndalesh del i madh sipër, me trailerin e tij. Shkronja të qarta kudo, përshkrimi i plotë te faqja e filmit, dhe shumë rregullime.",
- "file": "kinoteka2-181.ktu",
- "sha256": "f8e27cd274b6d817fc98090e33564d9d0bcbb60544e84838d9f122c3609d5b43",
- "size": 14002940,
+ "code": 183,
+ "name": "1.1.37",
+ "notes": "filma24 pyetet për çdo film më vete: një film i mbyllur atje nuk i ndalon më të tjerët.",
+ "file": "kinoteka2-183.ktu",
+ "sha256": "f308534ebc6653e1ee5aa43527aca56230ffbd5b048d7d639208c1ad4b35b7a2",
+ "size": 14003201,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
