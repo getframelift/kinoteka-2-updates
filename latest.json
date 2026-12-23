@@ -1,10 +1,10 @@
 {
- "code": 185,
- "name": "1.1.38",
- "notes": "Te Cilësimet → Aplikacioni: butoni “Titrat te filma24” kontrollon cilët filma i kanë titrat të hapur atje.",
- "file": "kinoteka2-185.ktu",
- "sha256": "8633c50fd9fa501d80776ea9c878f57cbc55d7b46d1017f46d95d3eba4e73363",
- "size": 14004639,
+ "code": 187,
+ "name": "1.1.39",
+ "notes": "Titrat: më mirë në kohë me çdo version të filmit, dhe zgjidhet kopja që u përshtatet.",
+ "file": "kinoteka2-187.ktu",
+ "sha256": "9204eb663b00c3f8b3f25fcc4cd4b69984ef60e03ee3e46c6050cc2b4722b271",
+ "size": 14005889,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
