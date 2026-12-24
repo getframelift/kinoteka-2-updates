@@ -1,10 +1,10 @@
 {
- "code": 187,
- "name": "1.1.39",
- "notes": "Titrat: më mirë në kohë me çdo version të filmit, dhe zgjidhet kopja që u përshtatet.",
- "file": "kinoteka2-187.ktu",
- "sha256": "9204eb663b00c3f8b3f25fcc4cd4b69984ef60e03ee3e46c6050cc2b4722b271",
- "size": 14005889,
+ "code": 189,
+ "name": "1.1.40",
+ "notes": "Titrat: kontroll me buton për të gjithë filmat (Cilësimet → Aplikacioni), dhe titrat e ruajtura nuk humbin më.",
+ "file": "kinoteka2-189.ktu",
+ "sha256": "ae31f69e707e41328af08cad9d0ed4ea5a718a44230443b06bb10a0c8ef9c969",
+ "size": 14009635,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
