@@ -1,10 +1,10 @@
 {
- "code": 189,
- "name": "1.1.40",
- "notes": "Titrat: kontroll me buton për të gjithë filmat (Cilësimet → Aplikacioni), dhe titrat e ruajtura nuk humbin më.",
- "file": "kinoteka2-189.ktu",
- "sha256": "ae31f69e707e41328af08cad9d0ed4ea5a718a44230443b06bb10a0c8ef9c969",
- "size": 14009635,
+ "code": 191,
+ "name": "1.1.41",
+ "notes": "Kontrolli i titrave u përmirësua: filmat që u fshehën gabimisht kthehen.",
+ "file": "kinoteka2-191.ktu",
+ "sha256": "33d7f5f777d32520d35d16d945a915d14cf33ddb2862685702c87d43fcc9a2d6",
+ "size": 14010967,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
