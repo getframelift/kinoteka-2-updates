@@ -1,10 +1,10 @@
 {
- "code": 191,
- "name": "1.1.41",
- "notes": "Kontrolli i titrave u përmirësua: filmat që u fshehën gabimisht kthehen.",
- "file": "kinoteka2-191.ktu",
- "sha256": "33d7f5f777d32520d35d16d945a915d14cf33ddb2862685702c87d43fcc9a2d6",
- "size": 14010967,
+ "code": 193,
+ "name": "1.1.42",
+ "notes": "Një kontroll titrash për të gjitha pajisjet, hapje më e shpejtë dhe “Pamje e lehtë” ruhet gjithmonë.",
+ "file": "kinoteka2-193.ktu",
+ "sha256": "5a0fd95c7747a2d86ff4357825dcef5f9d2250d63b6d31e48a30148a6c019255",
+ "size": 14015989,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
