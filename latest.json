@@ -1,10 +1,10 @@
 {
- "code": 193,
- "name": "1.1.42",
- "notes": "Një kontroll titrash për të gjitha pajisjet, hapje më e shpejtë dhe “Pamje e lehtë” ruhet gjithmonë.",
- "file": "kinoteka2-193.ktu",
- "sha256": "5a0fd95c7747a2d86ff4357825dcef5f9d2250d63b6d31e48a30148a6c019255",
- "size": 14015989,
+ "code": 204,
+ "name": "1.1.43",
+ "notes": "Hapja tani është video dhe nuk ngec. Kreu hapet më shpejt, fotot dhe përshkrimet dalin menjëherë, lëvizja është më e lehtë.",
+ "file": "kinoteka2-204.ktu",
+ "sha256": "ffca0f776da487c05a1834f31708aeef308bd5d63d0a94400896b191495d964b",
+ "size": 16038777,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
