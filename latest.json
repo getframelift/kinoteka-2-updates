@@ -1,10 +1,10 @@
 {
- "code": 206,
- "name": "1.1.44",
- "notes": "U rregullua kalimi nga një film te tjetri: emri dhe përshkrimi i vjetër nuk dalin më mbi filmin e ri.",
- "file": "kinoteka2-206.ktu",
- "sha256": "143f6b53f1c4df5b22a1df92873bfbd2ebf73440569e94b3a7a97b81fb09b162",
- "size": 16127470,
+ "code": 208,
+ "name": "1.1.45",
+ "notes": "Titra shqip edhe nga Sinjali, kur asnjë titër i bërë nga njerëz s’është në kohë me filmin.",
+ "file": "kinoteka2-208.ktu",
+ "sha256": "b7351f36a22fd1ce462403c0f755078d92a9c685007b1f8db3e67e1fcf184c72",
+ "size": 16129018,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
