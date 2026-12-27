@@ -1,10 +1,10 @@
 {
- "code": 212,
- "name": "1.1.47",
- "notes": "Kreu mëson shijen tënde: filma të rinj për ty, zhanret që të pëlqejnë dhe një “% për ty” që tregon të vërtetën",
- "file": "kinoteka2-212.ktu",
- "sha256": "1465dea15a176e4c86be4ba3c0fc7d59006b08103ff90d34faaee4b84528dd50",
- "size": 17117236,
+ "code": 217,
+ "name": "1.1.48",
+ "notes": "Filmat e rinj të javës sugjerohen sipas shijes tënde, pa pritur version të ri",
+ "file": "kinoteka2-217.ktu",
+ "sha256": "3ea6306872b6d96985b4ffb1434cfdeef18d7293fb6af559b798562f10c0a8fd",
+ "size": 17117604,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
