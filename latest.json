@@ -1,10 +1,10 @@
 {
- "code": 204,
- "name": "1.1.43",
- "notes": "Hapja tani është video dhe nuk ngec. Kreu hapet më shpejt, fotot dhe përshkrimet dalin menjëherë, lëvizja është më e lehtë.",
- "file": "kinoteka2-204.ktu",
- "sha256": "ffca0f776da487c05a1834f31708aeef308bd5d63d0a94400896b191495d964b",
- "size": 16038777,
+ "code": 206,
+ "name": "1.1.44",
+ "notes": "U rregullua kalimi nga një film te tjetri: emri dhe përshkrimi i vjetër nuk dalin më mbi filmin e ri.",
+ "file": "kinoteka2-206.ktu",
+ "sha256": "143f6b53f1c4df5b22a1df92873bfbd2ebf73440569e94b3a7a97b81fb09b162",
+ "size": 16127470,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
