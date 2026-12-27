@@ -1,10 +1,10 @@
 {
- "code": 210,
- "name": "1.1.46",
- "notes": "Titrat e Sinjalit u hoqën krejt. Kreu: filmat e duhur në rreshtin e duhur, pa u përsëritur",
- "file": "kinoteka2-210.ktu",
- "sha256": "368b5e649c4e6f7009de40dbea3ff4cfbb31917d7f0c98e08424b6c09162aa6b",
- "size": 16446506,
+ "code": 212,
+ "name": "1.1.47",
+ "notes": "Kreu mëson shijen tënde: filma të rinj për ty, zhanret që të pëlqejnë dhe një “% për ty” që tregon të vërtetën",
+ "file": "kinoteka2-212.ktu",
+ "sha256": "1465dea15a176e4c86be4ba3c0fc7d59006b08103ff90d34faaee4b84528dd50",
+ "size": 17117236,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
