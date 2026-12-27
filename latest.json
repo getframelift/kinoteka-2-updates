@@ -1,10 +1,10 @@
 {
- "code": 208,
- "name": "1.1.45",
- "notes": "Titra shqip edhe nga Sinjali, kur asnjë titër i bërë nga njerëz s’është në kohë me filmin.",
- "file": "kinoteka2-208.ktu",
- "sha256": "b7351f36a22fd1ce462403c0f755078d92a9c685007b1f8db3e67e1fcf184c72",
- "size": 16129018,
+ "code": 210,
+ "name": "1.1.46",
+ "notes": "Titrat e Sinjalit u hoqën krejt. Kreu: filmat e duhur në rreshtin e duhur, pa u përsëritur",
+ "file": "kinoteka2-210.ktu",
+ "sha256": "368b5e649c4e6f7009de40dbea3ff4cfbb31917d7f0c98e08424b6c09162aa6b",
+ "size": 16446506,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
