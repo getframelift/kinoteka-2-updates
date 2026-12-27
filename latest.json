@@ -1,10 +1,10 @@
 {
- "code": 217,
- "name": "1.1.48",
- "notes": "Filmat e rinj të javës sugjerohen sipas shijes tënde, pa pritur version të ri",
- "file": "kinoteka2-217.ktu",
- "sha256": "3ea6306872b6d96985b4ffb1434cfdeef18d7293fb6af559b798562f10c0a8fd",
- "size": 17117604,
+ "code": 219,
+ "name": "1.1.49",
+ "notes": "Vetëm titra të bëra nga njerëz: përkthimi automatik u hoq fare. 59 filma të tjerë me titra shqip.",
+ "file": "kinoteka2-219.ktu",
+ "sha256": "7ea3e093252725a05720d6cc5d8ee9c108a2f6c20141715ee419a0c7eb92227a",
+ "size": 17118176,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
