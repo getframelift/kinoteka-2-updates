@@ -1,10 +1,10 @@
 {
- "code": 222,
- "name": "1.1.50",
- "notes": "Zile për episodet e reja, si te Netflix. “Ndihmë nga larg” te Cilësimet. Titrat dhe kopjet janë gjithmonë të filmit të duhur.",
- "file": "kinoteka2-222.ktu",
- "sha256": "cf3141695eb491c8c7579c98d5422c78740f89b3adff961f00e699122c4d140b",
- "size": 17130374,
+ "code": 225,
+ "name": "1.1.51",
+ "notes": "Traileri i filmit ku ndalon shihet i plotë, i madh dhe i qartë, me përshkrimin përbri.",
+ "file": "kinoteka2-225.ktu",
+ "sha256": "f8a1d3c88ba48627569d631fed1ebfbe5e014c195ad177af51235dd761970ed1",
+ "size": 17132085,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
