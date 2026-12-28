@@ -1,10 +1,10 @@
 {
- "code": 219,
- "name": "1.1.49",
- "notes": "Vetëm titra të bëra nga njerëz: përkthimi automatik u hoq fare. 59 filma të tjerë me titra shqip.",
- "file": "kinoteka2-219.ktu",
- "sha256": "7ea3e093252725a05720d6cc5d8ee9c108a2f6c20141715ee419a0c7eb92227a",
- "size": 17118176,
+ "code": 222,
+ "name": "1.1.50",
+ "notes": "Zile për episodet e reja, si te Netflix. “Ndihmë nga larg” te Cilësimet. Titrat dhe kopjet janë gjithmonë të filmit të duhur.",
+ "file": "kinoteka2-222.ktu",
+ "sha256": "cf3141695eb491c8c7579c98d5422c78740f89b3adff961f00e699122c4d140b",
+ "size": 17130374,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
