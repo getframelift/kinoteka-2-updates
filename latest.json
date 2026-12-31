@@ -1,10 +1,10 @@
 {
- "code": 228,
- "name": "1.1.52",
- "notes": "Kontrolli i titrave ecën më shpejt: çdo natë filma të rinj, dhe vazhdon vetë nga aty ku mbeti.",
- "file": "kinoteka2-228.ktu",
- "sha256": "57df7beb7c046fabedd8506266eee03ed5b85cda7bd4618863ee02f6a4ada70d",
- "size": 17132875,
+ "code": 231,
+ "name": "1.1.53",
+ "notes": "Kinoteka hapet më shpejt në ekranin e madh dhe nuk ngec më. Përshkrimet janë të plota, pa “…”.",
+ "file": "kinoteka2-231.ktu",
+ "sha256": "44a987863c124b3e121c4ece37528fe341079aa49d58503d04d1b86cb8b78441",
+ "size": 18013368,
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
