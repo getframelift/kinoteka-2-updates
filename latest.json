@@ -1,10 +1,11 @@
 {
- "code": 231,
- "name": "1.1.53",
+ "code": 235,
+ "name": "1.1.54",
  "notes": "Kinoteka hapet më shpejt në ekranin e madh dhe nuk ngec më. Përshkrimet janë të plota, pa “…”.",
- "file": "kinoteka2-231.ktu",
- "sha256": "44a987863c124b3e121c4ece37528fe341079aa49d58503d04d1b86cb8b78441",
- "size": 18013368,
+ "file": "kinoteka2-235.ktu",
+ "sha256": "6b472dc626ad6bfd946799241b44a03eeb93b381b5e185c6905289e001eb435a",
+ "size": 17941484,
+ "java": "0ba6194a46b35a7550eab14783d59b0f36520001ac445d654d0f3c7cdac0ae70",
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
   "db": "https://kinoteka-87b10-default-rtdb.europe-west1.firebasedatabase.app"
