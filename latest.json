@@ -1,10 +1,10 @@
 {
- "code": 235,
- "name": "1.1.54",
- "notes": "Kinoteka hapet më shpejt në ekranin e madh dhe nuk ngec më. Përshkrimet janë të plota, pa “…”.",
- "file": "kinoteka2-235.ktu",
- "sha256": "6b472dc626ad6bfd946799241b44a03eeb93b381b5e185c6905289e001eb435a",
- "size": 17941484,
+ "code": 238,
+ "name": "1.1.55",
+ "notes": "Titrat e bërë nga njerëz dalin të parët dhe rrinë në kohë edhe kur filmi kalon te një kopje tjetër. 160 filma të tjerë me titra shqip. Filmat nisin më shpejt.",
+ "file": "kinoteka2-238.ktu",
+ "sha256": "409aac7682484aff89a985a9515e0c04e9b721056bc4a282e5345c76a45c78df",
+ "size": 18053309,
  "java": "0ba6194a46b35a7550eab14783d59b0f36520001ac445d654d0f3c7cdac0ae70",
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
