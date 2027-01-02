@@ -1,10 +1,10 @@
 {
- "code": 244,
- "name": "1.1.57",
- "notes": "Faqja “Filma” me filtra (zhanri, në trend, më të vlerësuarit, viti, gjuha), “Seriale” vetëm me titra shqip nga njerëz, asnjë titër nga kompjuteri, filma të rinj vetvetiu",
- "file": "kinoteka2-244.ktu",
- "sha256": "fa99aea5b2e29b59cd3d7e11cb79581f1c6abc76f28eca8b078b4d2259dcf571",
- "size": 18819093,
+ "code": 245,
+ "name": "1.1.58",
+ "notes": "Titra shqip nga filma24 si zgjedhje e fundit — vetëm kur asnjë burim tjetër s'ka titra shqip për filmin.",
+ "file": "kinoteka2-245.ktu",
+ "sha256": "f93735a3f79f349c5ce5fbf2396e1d81a5feecd9d981a223c5c52a49b6102d18",
+ "size": 18916188,
  "java": "0ba6194a46b35a7550eab14783d59b0f36520001ac445d654d0f3c7cdac0ae70",
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
