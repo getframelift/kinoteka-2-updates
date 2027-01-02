@@ -1,10 +1,10 @@
 {
- "code": 247,
- "name": "1.1.59",
- "notes": "Dalin të gjithë filmat; fshihen vetëm ata që s'kanë fare titra shqip (nga shtesat ose filma24).",
- "file": "kinoteka2-247.ktu",
- "sha256": "5a363771c3edbd1dbcdda8b5ff67ad6a63abbf9ea753264608f4ed88be75b6b8",
- "size": 18916468,
+ "code": 248,
+ "name": "1.1.60",
+ "notes": "Kur kopja s'ka titra shqip dhe filma24 e ka filmin, luhet vetë videoja e filma24 me titrat e veta shqip.",
+ "file": "kinoteka2-248.ktu",
+ "sha256": "1bac4d45b91d39e7ee72193c70eecd1f3b4b00072ecd94c6a7c6f571002f59fd",
+ "size": 18916624,
  "java": "0ba6194a46b35a7550eab14783d59b0f36520001ac445d654d0f3c7cdac0ae70",
  "fb": {
   "key": "AIzaSyCURczmPy4VEmlV4p166ZzkU16k8wS81JQ",
